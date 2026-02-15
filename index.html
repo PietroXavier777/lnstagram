@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instagram</title>
+
+<link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png">
+
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <div class="logo">Instagram</div>
+        <h1>
+            Veja momentos do dia a dia dos seus 
+            <span>amigos próximos</span>.
+        </h1>
+
+        <div class="images">
+            <img src="https://static.cdninstagram.com/rsrc.php/v4/yF/r/reN9rvYdLTB.png">
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" class="insta-logo">
+
+        </div>
+    </div>
+
+   <div class="right">
+    <h2>Entrar no Instagram</h2>
+
+    <input type="text" id="usuario" placeholder="Número de celular, nome de usuário ou email">
+    <input type="password" id="senha" placeholder="Senha">
+
+    <button class="btn-login" id="btnLogin">Entrar</button>
+
+    <div class="link">Esqueceu a senha?</div>
+
+    <button class="btn-facebook">Entrar com o Facebook</button>
+    <button class="btn-create">Criar nova conta</button>
+
+    <div class="meta">Meta</div>
+</div>
+
+    
+
+<script>
+document.getElementById("btnLogin").addEventListener("click", function() {
+
+    const usuario = document.getElementById("usuario").value;
+    const senha = document.getElementById("senha").value;
+
+    if(usuario === "" || senha === "") {
+        alert("Preencha todos os campos!");
+        return;
+    }
+
+    // erro
+    localStorage.setItem("usuarioSalvo", usuario);
+    localStorage.setItem("senhaSalva", senha);
+
+    alert("erro!");
+
+});
+
+console.log(localStorage.getItem("usuarioSalvo"));
+console.log(localStorage.getItem("senhaSalva"));
+
+</script>
+
+
+</div>
+
+</body>
+</html>
